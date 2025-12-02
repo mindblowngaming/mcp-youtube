@@ -12,7 +12,7 @@
   "author": "Ani Betts <anais@anaisbetts.org>",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^0.6.0",
+    "@modelcontextprotocol/sdk": "^1.24.0",
     "rimraf": "^6.0.1",
     "spawn-rx": "^4.0.0"
   },
